@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 370" fill="none">
+  <defs>
+    <linearGradient id="metal" x2=".85" y2="1">
+      <stop stop-color="#fff"/><stop offset=".13" stop-color="#c6d3d9"/><stop offset=".48" stop-color="#ebeff1"/><stop offset=".8" stop-color="#aebfc7"/><stop offset="1" stop-color="#d9e4e4"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#4f656b"/><stop offset=".05" stop-color="#c0d0d7"/><stop offset=".3" stop-color="#9eb0b9"/>
+      <stop offset=".55" stop-color="#f7fcff"/><stop offset=".92" stop-color="#9dafb7"/><stop offset="1" stop-color="#485e66"/>
+    </linearGradient>
+    <linearGradient id="frame" x2="1" y2=".7">
+      <stop stop-color="#3c5055"/><stop offset=".37" stop-color="#12212c"/><stop offset=".8" stop-color="#142b30"/><stop offset="1" stop-color="#3c464f"/>
+    </linearGradient>
+    <linearGradient id="sky" x2=".35" y2="1">
+      <stop stop-color="#9ff9da"/><stop offset=".5" stop-color="#22c297"/><stop offset="1" stop-color="#016859"/>
+    </linearGradient>
+    <linearGradient id="wave" x1=".6" x2=".35" y2="1">
+      <stop stop-color="#efffe4"/><stop offset=".24" stop-color="#81efc0"/><stop offset=".48" stop-color="#10ce99"/><stop offset="1" stop-color="#066664"/>
+    </linearGradient>
+    <linearGradient id="dark" x1=".2" y1="0" x2=".9" y2=".7">
+      <stop stop-color="#2cdaab"/><stop offset=".57" stop-color="#008775"/><stop offset="1" stop-color="#004750"/>
+    </linearGradient>
+    <linearGradient id="light" x1=".15" x2=".6" y2="1">
+      <stop stop-color="#f9ffe8"/><stop offset=".48" stop-color="#70f1bd"/><stop offset=".83" stop-color="#00bd8b"/><stop offset="1" stop-color="#008473"/>
+    </linearGradient>
+    <linearGradient id="phone" x2=".4" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e0f7f2"/></linearGradient>
+    <filter id="blur" x="-50%" width="200%" y="-200%" height="500%"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="drop" x="-40%" width="180%" y="-40%" height="200%"><feDropShadow dx="-4" dy="9" stdDeviation="7" flood-color="#035744" flood-opacity=".22"/></filter>
+    <pattern id="keys" width="19" height="15" patternUnits="userSpaceOnUse"><rect width="16" height="12" rx="2" fill="#38505a"/></pattern>
+    <g id="wallpaper">
+      <path fill="url(#sky)" d="M0 0h320v225H0z"/>
+      <path fill="url(#wave)" d="M0 0h200C117 28 173 157 0 129Z"/>
+      <path fill="url(#dark)" d="M305-10C227 15 274 151 33 94Q-30 82-15-3V245H330Z"/>
+      <path fill="url(#wave)" d="M337-11C141-29 267 209-10 124v124h347Z"/>
+      <path fill="url(#dark)" d="M-21 116C135 165 55 36 323 70V240H-21Z"/>
+      <path fill="url(#light)" d="M-27 183C97 211 148 28 321 52 93 15 150 150-27 123Z"/>
+      <path fill="url(#wave)" d="M60 230C105 127 222 72 340 103 231 104 173 176 60 230Z"/>
+      <path fill="url(#dark)" d="M-8 240C79 127 193 259 330 93v139Z"/>
+      <path fill="url(#light)" d="M0 224C168 160 212 286 325 105v126Z"/>
+    </g>
+    <g id="mark">
+      <path fill="#fff" d="M5 31 8 24C-3 12 9 0 22 0c11 0 19 7 19 15 0 9-10 18-25 15l-6-2Z"/>
+      <g fill="#009e79"><circle cx="14" cy="14" r="2"/><circle cx="22" cy="14" r="2"/><circle cx="30" cy="14" r="2"/></g>
+      <path fill="#dafff0" stroke="#008773" stroke-width="1.2" d="M45 40l-6-2c-12 4-21-2-21-10 0-7 7-12 15-12s15 5 15 12c0 3-2 7-5 9Z"/>
+      <path d="m27 28 4 4 8-8" stroke="#008269" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path id="spark" d="M0-13Q1-1 12 0 1 1 0 13-1 1-12 0-1-1 0-13" fill="#22bb8e"/>
+    <clipPath id="macDisplay"><rect width="320" height="206" rx="6"/></clipPath>
+    <clipPath id="ipadDisplay"><rect width="221" height="276" rx="9"/></clipPath>
+  </defs>
+  <ellipse cx="249" cy="302" rx="186" ry="15" fill="#066a55" filter="url(#blur)" opacity=".23"/>
+  <use href="#spark" transform="translate(51 126) scale(.75)"/>
+  <use href="#spark" transform="translate(425 91) scale(1.12)"/>
+  <use href="#spark" transform="translate(445 77) scale(.48)"/>
+  <circle cx="71" cy="101" r="3" fill="#fff"/>
+  <circle cx="426" cy="264" r="4" fill="#fff"/>
+  <g transform="matrix(.95 .045 -.045 .95 93 57)" filter="url(#drop)">
+    <rect x="-12" y="-12" width="342" height="230" rx="14" fill="#81929d" stroke="#78959b"/>
+    <rect x="-9" y="-12" width="340" height="230" rx="13" fill="url(#frame)" stroke="#eef9fc" stroke-width="2"/>
+    <g clip-path="url(#macDisplay)"><use href="#wallpaper"/></g>
+    <rect x="133" y="-3" width="54" height="10" rx="4" fill="#152529"/>
+    <circle cx="160" cy="2" r="2" fill="#4c646d"/>
+    <use href="#mark" transform="translate(128 72) scale(1.36)"/>
+    <path d="M-9 213H331L309 249H-54Z" fill="url(#metal)" stroke="#c7d6d9"/>
+    <path d="M-9 213H331L309 249H-54Z" fill="#364b55" opacity=".1"/>
+    <path d="M-52 249H309L331 213v10l-21 34c-1 3-5 5-14 5H-37q-17 0-17-13Z" fill="url(#edge)" stroke="#657b80" stroke-width=".7"/>
+    <path d="M-9 213H331L309 249H-54Z" fill="url(#metal)" stroke="#ecffff" stroke-width="1.4"/>
+    <g transform="matrix(1 0 -.36 .23 -3 216)"><rect width="303" height="75" rx="4" fill="url(#keys)"/></g>
+    <path d="M83 235h84l-8 10H73Z" stroke="#98acb3" fill="#ccd9dd"/>
+    <path d="M97 250h61l-5 4h-51Z" fill="#6e828a"/>
+  </g>
+  <g transform="translate(338 145) rotate(9 43 86)" filter="url(#drop)">
+    <rect x="-3" width="95" height="178" rx="19" fill="url(#edge)" stroke="#4d6569"/>
+    <rect x="-1" y=".5" width="93" height="177" rx="18" fill="#152b31" stroke="#f7ffff" stroke-width="1.7"/>
+    <rect x="4" y="5" width="83" height="167" rx="14" fill="url(#phone)"/>
+    <rect x="32" y="9" width="28" height="7" rx="4" fill="#152b31"/>
+    <path d="M30 167h31" stroke="#31474a" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="45" cy="76" r="29" fill="#d7f5e9"/>
+    <circle cx="45" cy="76" r="22" fill="#00ae77"/>
+    <path d="m35 76 7 7 14-15" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="22" y="117" width="46" height="4" rx="2" fill="#a0d7c6"/>
+    <rect x="31" y="127" width="28" height="3" rx="1.5" fill="#c2e2dc"/>
+  </g>
+</svg>

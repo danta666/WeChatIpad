@@ -1,0 +1,16 @@
+{
+  "first": {
+    "items": [
+      {"id": "tea-01", "title": "春茶怎么泡", "author": "山间茶铺", "draft": "这款春茶的演示配方建议用 85°C 的水。"},
+      {"id": "tea-02", "title": "春茶怎么存", "author": "山间茶铺"}
+    ],
+    "next": "second"
+  },
+  "second": {
+    "items": [
+      {"id": "tea-02", "title": "春茶怎么存", "author": "山间茶铺"},
+      {"id": "tea-03", "title": "春茶怎么泡", "author": "小院茶房"}
+    ],
+    "next": null
+  }
+}

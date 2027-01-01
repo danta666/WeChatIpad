@@ -1,0 +1,26 @@
+[
+  {
+    "id": "evt-01",
+    "kind": "question",
+    "clip": "tea-01",
+    "text": "这款茶用多少度的水？"
+  },
+  {
+    "id": "evt-01",
+    "kind": "question",
+    "clip": "tea-01",
+    "text": "这款茶用多少度的水？"
+  },
+  {
+    "id": "evt-02",
+    "kind": "question",
+    "clip": "tea-01",
+    "text": "可以退货吗？"
+  },
+  {
+    "id": "evt-03",
+    "kind": "question",
+    "clip": "tea-03",
+    "text": "这款茶用多少度的水？"
+  }
+]

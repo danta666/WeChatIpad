@@ -1,10 +1,31 @@
 # 微信iPad协议与微信Mac协议 · 微信视频号 API  Wechat-iPad-Mac-Protocol
 
+[English](README_EN.md) · [离线演示与运行命令](examples/README.md) · [技术文章](docs/README.md) · [FAQ](FAQ.md) · [更新日志](CHANGELOG.md)
+
 **WeChatIpad 持续更新维护中**　提供最新的微信 iPad 协议、Mac 协议接口（**区别于没人维护的半成品**）。我们注重接口的安全与稳定，定期更新，并通过大量实践形成了稳定的安全策略，**极大降低封号问题的发生概率**。
 
 如果你希望获得**高质量的一对一服务、最新版的功能、实时性较强的日常维护**，欢迎添加 QQ 详谈。我们期待与你**长期稳定合作共赢**，为你的产品保驾护航。
 
 提供**高性能、高可靠、高并发、低延时的 API 接口**。有需要请添加 **QQ 2950561045**。**添加请备注你的业务，不针对个人，只针对公司。黑灰产请勿扰。**
+
+## 先在本地试一次
+
+从仓库首页选择 **Code → Download ZIP**，完整解压后，用浏览器打开 [examples/login-ui/index.html](examples/login-ui/index.html)。选择 Mac 或 iPad，点「开始模拟登录」→「模拟扫码」→「模拟确认」。不用安装依赖，也无需拿出手机。
+
+![WeChatIpad 离线演示，包含设备选择、模拟区域和运行记录](assets/offline-login.png)
+
+| 示例 | 可以验证什么 |
+| --- | --- |
+| [Java · 登录状态](examples/java-demo/LoginDemo.java) | 上一轮迟到的操作会不会让下一轮误判成功 |
+| [Python · 视频号检索](examples/python-demo/catalog.py) | 两页四条数据，为什么去重后还有两条同名视频 |
+| [Node.js · 客服草稿](examples/nodejs-demo/inbox.js) | 同一个问题，哪次生成草稿，哪次交给人工 |
+| [Webhook · 本机重放](examples/webhook-demo/replay.py) | 同一条咨询重复投递，怎样只保留一份 |
+
+[查看运行命令和预期结果](examples/README.md) · [从五篇技术文章中选一个场景](docs/README.md)
+
+以上是独立编写的教学示例，全部采用虚构数据。下方介绍的是商业服务和可另行提供的客户端模块。
+
+## 商业服务与设备验证
 
 **如果你的账号遇到下图这类提示，也可以自动完成验证。** 请由账号本人将手机与平板或电脑连接到同一网络，再按微信提示操作。验证结果以微信页面显示为准。
 
